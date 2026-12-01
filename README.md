@@ -32,7 +32,7 @@
 
 - 📫 How to reach me **dasvishal60@gmail.com**
 
-- 📄 Know about my experiences [Resume](https://drive.google.com/file/d/11isP2KiQt9sFtk5h8LBUvQRPe0Fv3vmK/view)
+- 📄 Know about my experiences [Resume](https://drive.google.com/file/d/1lBQ7lt3Tf_y4yuc-y9y_r70TVZu9B7kV/view)
 
 ###
 
